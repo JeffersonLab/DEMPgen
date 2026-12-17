@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 2.8)
+cmake_minimum_required(VERSION 3.5)
 project(DEMPgen)
 set (DEMPgen_VERSION_MAJOR 0)
 set (DEMPgen_VERSION_MINOR 1)

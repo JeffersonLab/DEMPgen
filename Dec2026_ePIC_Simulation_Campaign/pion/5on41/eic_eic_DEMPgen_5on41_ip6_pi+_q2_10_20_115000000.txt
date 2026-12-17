@@ -1,0 +1,45 @@
+Seed used for the Random Number Generator                                            72867
+
+Total events tried                                                               115000000
+Total events cut                                                                 114599753              99.652 %
+Total events recorded                                                               400247            0.348041 %
+Total events cut + recorded = events tried?                                        Yes! :)
+
+Cut details -                                                         
+Events cut due to ejectile (X) energy NaN                                          7973191             6.93321 %
+Events cut due to conservation law check failure                                   1787854             1.55466 %
+Events cut due to negative Wsq value                                              10624016             9.23827 %
+Events cut due to qsq < 3.5 or qsq > 35.0                                                0                   0 %
+Events cut due to W < 2.0 or W > 10.2                                             24996005             21.7357 %
+Events cut due to -t > 0.5 GeV                                                    69218687             60.1902 %
+Events cut due to -ve cross section value                                                0                   0 %
+Events cut due to -ve weight value                                                       0                   0 %
+
+Conservation law checks details -                                     
+Total events PASSING conservation law check with tolerance 1.00e-05            1.05239e+08
+Events cut due to energy conservation check ONLY                               1.78785e+06             1.55466 %
+Events cut due to momentum conservation check ONLY                                       0                   0 %
+Events cut due to energy AND momentum conservation checks                                0                   0 %
+Events cut due to px conservation law check                                              0                   0 %
+Events cut due to py conservation law check                                              0                   0 %
+Events cut due to pz conservation law check                                              0                   0 %
+Events cut due to px and py conservation law checks                                      0                   0 %
+Events cut due to px and pz conservation law checks                                      0                   0 %
+Events cut due to py and pz conservation law checks                                      0                   0 %
+Events cut due to px, py and pz conservation law checks                                  0                   0 %
+
+Weight correction factors -                                           
+Ratio of phase space factors (fPSF_org/fPSF)                                      0.973048
+Ratio of tried to physical events                                                  1.21545
+ 1. If the first ratio is not ~1.0 (+/- 0.05), check the number of recorded events. If the number of recorded events is < 50,000, increase the number of attempted events to generate more data. If the the ratio does not converge to ~1.0, multiply all individual event weights by this factor during analysis. Alternatively, this number can be treated as a tolerance on weights.
+ 2. If the second ratio is large (> XX), then again, multiply all invidiual event weights by this factor during analysis. Again, this could also be considered as a tolerance on weights.
+
+Energies, angles, and phase space factors -                           
+                                                                              User-defined          Calculated              Actual
+Scattered electron energies (Low)                                                      2.5                4.77             4.77133
+Scattered electron energies (High)                                                    12.5                5.86             5.84127
+Scattered electron angles (Low)                                                        128                 128                 128
+Scattered electron angles (High)                                                       144                 144                 144
+Scattered ejectile angles (Low)                                                          0                 8.8             9.64435
+Scattered ejectile angles (High)                                                       100                63.9             63.7459
+Phase space factors (fPSF fSF_org)                                                 4.56197             4.43902
