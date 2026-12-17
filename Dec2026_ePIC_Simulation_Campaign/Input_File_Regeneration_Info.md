@@ -1,6 +1,4 @@
-
-
-61;8401;1c# Stephen JD Kay (stephen.kay@york.ac.uk) - 16/12/2026 - University of York
+#  Stephen JD Kay (stephen.kay@york.ac.uk) - 16/12/2026 - University of York
 
 The steps below were carried out within eic-shell on the JLab iFarm using:
 
