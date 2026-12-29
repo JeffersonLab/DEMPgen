@@ -4,6 +4,7 @@
 
 #include "Asymmetry.hxx"
 
+#include <iostream>
 #include <string>
 #include <algorithm>
 #include <vector>
