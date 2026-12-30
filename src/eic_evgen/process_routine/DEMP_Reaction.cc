@@ -3,9 +3,11 @@
 
 #include <sys/stat.h>
 
+#include "TSystem.h"
+
 using namespace std;
 
-extern char* DEMPgen_Path;
+extern std::string DEMPgen_Output_Path;
 
 DEMP_Reaction::DEMP_Reaction(){ 
 
@@ -253,16 +255,16 @@ void DEMP_Reaction::Init(){
 	
   rEjectile_charge = ExtractCharge(rEjectile);
 
-  const char* dir_name = Form("%s/data/output", DEMPgen_Path);
+  const char* dir_name = DEMPgen_Output_Path.c_str();
   struct stat sb;
 
   if (stat(dir_name, &sb) == 0) {
-    cout << "data/output file directory found from DEMPgen directory - " << dir_name  << endl;
+    cout << "Output file directory found - " << dir_name  << endl;
   }
   else {
-    cout << "data/output file directory not found from DEMPgen directory - " << dir_name  << endl;
-    cout << "Making data/output directory!" << endl;
-    mkdir(dir_name,0777);
+    cout << "Output file directory not found - " << dir_name  << endl;
+    cout << "Making output directory!" << endl;
+    gSystem->mkdir(dir_name, kTRUE);
   } 
   
   sTFile = Form("%s/eic_%s.txt", dir_name, gfile_name.Data());

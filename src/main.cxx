@@ -56,6 +56,7 @@ using namespace constants;
 
 TFile * AsymmFile;
 char* DEMPgen_Path;
+std::string DEMPgen_Output_Path;
 
 Json::Value obj; //Declared here for global access
 
@@ -77,6 +78,15 @@ int main(int argc, char** argv){
     cerr << "!!!!! ERROR !!!!! DEMPgen environment variable not set !!!!! ERROR !!!!!" << endl;
     cerr << "!!!!! ERROR !!!!! Source the setup.sh (or .csh) script and rerun !!!!! ERROR !!!!!" << endl;
     exit(0);
+  }
+
+  // Output directory: $DEMPGEN_OUTPUT_DIR if set, data/output in the DEMPgen directory otherwise
+  const char* output_dir = getenv("DEMPGEN_OUTPUT_DIR");
+  if (output_dir != nullptr && output_dir[0] != '\0') {
+    DEMPgen_Output_Path = output_dir;
+  }
+  else {
+    DEMPgen_Output_Path = string(DEMPgen_Path) + "/data/output";
   }
   
   // Parsing of config file.
@@ -210,7 +220,8 @@ int main(int argc, char** argv){
    
     int event_status = 0;
    
-    file_name = Form("%s/data/output/Solid_DEMP_%s.root", DEMPgen_Path, file_name.Data());
+    gSystem->mkdir(DEMPgen_Output_Path.c_str(), kTRUE);
+    file_name = Form("%s/Solid_DEMP_%s.root", DEMPgen_Output_Path.c_str(), file_name.Data());
 
     TreeBuilder * Output = new TreeBuilder(file_name.Data(), "t1");
 
